@@ -4,14 +4,7 @@
 #include <string>
 #include <climits>
 
-/*
- * ============================================================
- *  Custom Min-Heap with O(log n) Decrease-Key
- *  Used by Dijkstra's Algorithm
- *  indexMap tracks each station's position in the heap array
- *  so updatePriority is O(log n) instead of O(n)
- * ============================================================
- */
+
 
 class Heap {
 public:
